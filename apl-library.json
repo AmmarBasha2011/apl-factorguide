@@ -1,0 +1,20 @@
+{
+  "name": "factorguide",
+  "package": "factorguide",
+  "version": "1.0.0",
+  "title": "مكتبة factorguide للغة APL",
+  "description": "مكتبة factorguide للغة APL. كلمات عربية للغة APL تلف حزمة factorguide.",
+  "entry": "factorguide_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "factorguide"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "factorguide"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-factorguide"
+}
